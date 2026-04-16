@@ -1,0 +1,108 @@
+Структура папок библиотеки: Z:\51. Control Panel Data Sheets
+(снимок с диска, 2026-04-16; раздел 1. PLC: функциональный уровень → производитель → линейка)
+
+.
+|____0. Sample submittals
+| |____13660-002-B SCADA control panel Auburn LCP-B.pdf
+| |____13660-005-B SCADA control panel Winder LCP-W-TPS & LCP-W-lwps.pdf
+| |____Douglasville, GA Dog River Reservoir (25-0021) - Field Equipment Submittal.pdf
+| |____Douglasville, GA Dog River Reservoir (25-0021) Panel Submittal.pdf
+|____1. PLC
+| |____Controllers
+| | |____Allen-Bradley
+| | | |____CompactLogix
+| | | | |____Allen_Bradley_5069-FPD_Field_Potential_Distributor.pdf
+| | | | |____Allen_Bradley_5069-L306ER_CompactLogix_5380.pdf.bak
+| | | | |____Allen_Bradley_5069-L306ER_CompactLogix_5380_PLC_Processor.pdf
+| | | |____ControlLogix
+| | |____Schneider Electric
+| | |____Siemens
+| |____IO_Modules
+| | |____Allen-Bradley
+| | | |____Analog
+| | | | |____Allen_Bradley_5069-IF8_Compact5000_Analog_Input.pdf
+| | | | |____Flex IO 1794-um002_-en-p.pdf
+| | | |____Digital
+| | | | |____Allen_Bradley_5069-IA16_Compact5000_AC_Input.pdf
+| | | |____Point
+| | | | |____Point IO 1734-in510_-en-p.pdf
+| | |____Schneider Electric
+| | | |____Analog
+| | | |____Digital
+| | |____Siemens
+| | | |____Analog
+| | | |____Digital
+| |____Terminal Blocks
+| | |____Allen-Bradley
+| | | |____Allen_Bradley_1492-J4_Terminal_Blocks.pdf
+| | |____Schneider Electric
+| | |____Siemens
+|____2. HMI
+| |____Allen-Bradley
+| | |____Allen_Bradley_2711P-T12W21D8S_PanelView_Plus_7_12in.pdf
+| | |____Allen_Bradley_2713P_PanelView_5310.pdf
+|____3. Panel Enclosures
+| |____Free Standing
+| | |____Hoffman
+| | |____Saginaw
+| |____Wall mounted
+| | |____Saginaw
+| | | |____Saginaw_SCE-36EL3016LP_EnviroLine_Single Door.pdf
+|____4. Panel components - power distribution
+| |____Circuit Breakers
+| | |____120V, 1P
+| | | |____Phoenix Contact
+| | | | |____Phoenix_Contact_TMC81C_Circuit_Breaker.pdf
+| | |____24VDC, 1P
+| |____Control relays
+| |____Fuses
+| | |____Gould_Altech_CAFL4U_Fuse_Assembly.pdf
+| | |____Gould_Altech_FUSES.pdf
+| |____Monitoring and protection
+| | |____Phoenix_Contact_2907918_Surge_Protector.pdf
+| |____Power Supply units
+| | |____Phoenix_Contact_2903148_TRIO_Power_Supply.pdf
+| |____Receptacles
+| | |____Weidmueller_6720005430_DIN_Receptacle.pdf
+| |____Surge Protection Devices
+| | |____Phoenix_Contact_2906798_Analog_Surge.pdf
+| |____UPS
+| | |____Eaton_9SX-1000_UPS.pdf
+|____5. Instruments
+| |____Analytical
+| |____Flow
+| |____Level
+| |____Lights
+| | |____Super_Bright_LED_LBFAWW24_Panel_Light.pdf
+| |____Pressure
+| |____Temperature
+|____6. Networking
+| |____Ethernet Switches
+| | |____Allen_Bradley_1783-CMS10B_Stratix_Switch.pdf
+| |____Fiber Components
+| | |____Hirschmann_MIPP_Modular_Patch_Panel.pdf
+| |____Media Converters
+| |____PoE
+| | |____Ubiquiti_U-POE+_PoE_Injector.pdf
+| |____Routers and Firewalls
+| |____Wireless and Cellular
+|____README - naming convention.txt
+
+
+Задача 1: (готово, тест прошел)
+Ты - инженер электрик в США
+У теб задание взять типовые сабмиталы и разбить на составляющие части для формирования бибилотеки сабмиталов.
+Библиптека находится по адрессу Z:\51. Control Panel Data Sheets
+И ты можешь увидеть структуру папок.  Последняя папка Sample submittals - это папка с типовыми сабмиталами которых мы будем резать на составляющие части.
+Проаналализируй папки и дай свои коментарии.
+
+
+Задача 2:(готово тест пройден)
+Прочитай всю задачу2 перед выполнением задачи.
+Основное задание - ВОЗЬМИ ФАЙЛ 0.Sample submittals\13660-002-B SCADA control panel Auburn LCP-B.pdf и разбери его на составляющие части и положи в нашу структру бибилотеки,  придерживаясь названий.
+Для тестинга сделай один составной елемент, например PLC контроллер. И я проверю результат. тогда сомжем дити дальше.
+
+тест прошел. теперь идем дальше - нарезаем остальные элементы из сабмитала источника. 
+
+Задача 3: 
+ ВОЗЬМИ ФАЙЛ 0.Sample submittals\13660-002-B SCADA control panel Auburn LCP-B.pdf и разбери его на составляющие части и положи в нашу структру бибилотеки,  придерживаясь

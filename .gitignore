@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+
+# Windows: accidental reserved-name file in repo root
+nul
+
+# Local Claude / Cursor overrides (optional secrets)
+.claude/settings.local.json
+
+# Microsoft Office lock / temporary
+~$*
+.~lock.*
+
+# Generated Word (optional — раскомментируйте, если не хотите хранить .docx в git)
+# **/Output/*.docx
